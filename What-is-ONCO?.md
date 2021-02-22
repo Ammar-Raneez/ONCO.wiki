@@ -1,1 +1,3 @@
 
+# Summary
+ONCO is a mobile application with the aim to establish a way to foresee the risk and appropriate measures for lung, skin and breast cancer.  The objective is to help people with a low-cost program to take a serious approach and thus make sure they spend more on a basic control. Ensure a 75% accuracy score so that users can be assured to decide whether a doctor needs to be seen based on outcomes.
